@@ -30,6 +30,8 @@ jobs:
         with:
           # NOTE: See `lint-update-ci` target in Makefile.
           version: v2.15.0
+          # build with the runner's Go: revive type-checks against GOROOT export data that an older-Go release binary cannot read
+          install-mode: goinstall
           args: --timeout=30m
 
       - name: Lint go
